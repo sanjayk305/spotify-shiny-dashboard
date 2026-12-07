@@ -1,6 +1,6 @@
 # Spotify Song Explorer: What Makes a Song Popular?
 
-![R](https://img.shields.io/badge/R-4.x-276DC3) ![Shiny](https://img.shields.io/badge/Shiny-dashboard-1DB954) ![License](https://img.shields.io/badge/license-MIT-green)
+![R](https://img.shields.io/badge/R-4.x-276DC3) ![Shiny](https://img.shields.io/badge/Shiny-dashboard-1DB954?style=flat) ![License](https://img.shields.io/badge/license-MIT-green)
 
 An interactive **R Shiny** dashboard over about 26,000 Spotify tracks. It asks whether measurable audio features (danceability, energy, tempo, loudness and so on) explain how popular a song becomes.
 
